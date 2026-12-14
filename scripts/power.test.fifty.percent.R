@@ -31,12 +31,11 @@ sample_size <- pwr.t.test(d = effect_size,
                           #this means we want a plus or minus 5, so 5 units taller or shorter
                           alternative = "two.sided")
 print(sample_size)
-#39 samples if we want 50% of the weight to be spot on
+#39 samples if we want 50% of the weight remaining to have this margin of error
 
 #the margin of error here represents plus or minus 5% of the weight. So we want our final estimate
 #of the weight removed (biomass) to be within a 5% window of the true weight.
 #Is this appropriate for this project?
 
-#A conservative stocking rate is 27% utilization
+#A conservative stocking rate varies regionally, but is often 27% utilization
 #What would that be in % weight remaining?
-#Would conservative stocking rate vary with individual species of grasses?
